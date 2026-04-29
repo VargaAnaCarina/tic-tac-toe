@@ -56,16 +56,7 @@ python tic_tac_toe.py
 
 ---
 
-## 📁 Structura proiectului
 
-```
-tic_tac_toe/
-│
-├── tic_tac_toe.py   # Codul sursă al jocului
-└── README.md         # Documentația proiectului
-```
-
----
 
 ## 🧠 Ce înveți din acest proiect
 
@@ -82,8 +73,7 @@ Acest proiect este liber de folosit, modificat și distribuit.
 
 ---
 
-Dacă vrei, pot să-ți creez și:
-- o versiune cu **interfață grafică (Tkinter)**  
+
 - o versiune **AI vs Player**  
 - un **pachet instalabil pip**  
 
